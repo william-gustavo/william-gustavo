@@ -9,8 +9,8 @@ Tenho como objetivo desenvolver soluções eficientes, estáveis e sustentáveis
 
 ### 🚀 Tecnologias & Ferramentas
 
-- **Front-end:** React, TypeScript, TailwindCSS  
-- **Back-end:** Node.js, Express, Kafka  
+- **Front-end:** React, Angular, TypeScript  
+- **Back-end:** Laravel, Node.js, Express, Kafka  
 - **Banco de Dados:** PostgreSQL, MySQL  
 - **Infraestrutura:** Docker, AWS, Git  
 
