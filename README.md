@@ -3,7 +3,7 @@
 💻 **Desenvolvedor Full Stack** com experiência na criação e manutenção de aplicações web escaláveis, utilizando **React** no front-end e **Node.js** no back-end.  
 Atuo com foco em **alta performance, boas práticas de desenvolvimento e arquitetura de microsserviços**, integrando tecnologias como **Apache Kafka** e **bancos de dados relacionais**.
 
-Tenho como objetivo desenvolver soluções eficientes, estáveis e sustentáveis, sempre priorizando qualidade, segurança e valor agregado ao negócio. Atualmente atuando na **Laon Labs**, contribuindo para o desenvolvimento de sistemas de alta disponibilidade e performance.
+Tenho como objetivo desenvolver soluções eficientes, estáveis e sustentáveis, sempre priorizando qualidade, segurança e valor agregado ao negócio. Atualmente atuando na **Buildbox**, contribuindo para o desenvolvimento de sistemas de alta disponibilidade e performance.
 
 ---
 
